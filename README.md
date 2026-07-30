@@ -254,13 +254,13 @@ The application will automatically open in your default browser and reload whene
 
 This project is deployed using **Vercel**.
 
-🔗 **Live Demo:** https://fin-track-five-puce.vercel.app/
+🔗 **Live Demo:** (Vercel).[https://fin-track-five-puce.vercel.app/]
 
 ---
 
 ## Repository
 
-🔗 **GitHub Repository:** https://github.com/Ashok-777/FinTrack
+🔗 **GitHub Repository:** GitHub.[https://github.com/Ashok-777/FinTrack]
 
 ---
 
