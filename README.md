@@ -158,8 +158,6 @@ Stay tuned as FinTrack evolves into a complete AI-powered personal finance ecosy
 
 ## License
 
-This project is licensed under the **GPL-3.0 License**.
-
 See the **LICENSE** file for more details.
 
 ---
@@ -254,13 +252,13 @@ The application will automatically open in your default browser and reload whene
 
 This project is deployed using **Vercel**.
 
-🔗 **Live Demo:** (Vercel).[https://fin-track-five-puce.vercel.app/]
+🔗 **Live Demo:** [FinTrack](https://fin-track-five-puce.vercel.app/)
 
 ---
 
 ## Repository
 
-🔗 **GitHub Repository:** GitHub.[https://github.com/Ashok-777/FinTrack]
+🔗 **GitHub Repository:** [Ashok-777/FinTrack](https://github.com/Ashok-777/FinTrack)
 
 ---
 
